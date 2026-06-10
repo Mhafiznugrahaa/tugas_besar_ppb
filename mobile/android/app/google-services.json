@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "498288842620",
+    "project_id": "itenglishlearn-app",
+    "storage_bucket": "itenglishlearn-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498288842620:android:fbbae9a0cf13e8df2a76f9",
+        "android_client_info": {
+          "package_name": "com.itenglish.it_english_learn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "498288842620-upldi4md7vv96hpf5c896ia5m49vro28.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.itenglish.it_english_learn",
+            "certificate_hash": "1982a3a96709535a2a387bac38b2b3384fe555e9"
+          }
+        },
+        {
+          "client_id": "498288842620-rhassmkj7jbbpa34rioqshtntik5svqr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAF9bRnPaKCyzG3LZsNs0RdC7t_YqXLV8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "498288842620-rhassmkj7jbbpa34rioqshtntik5svqr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
